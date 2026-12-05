@@ -1,4 +1,4 @@
-﻿"""Recuperação e avaliação da situação de aprendizagem."""
+﻿"""Recuperação e avaliação da situação de aprendizagem v2."""
 import argparse
 import csv
 import re
