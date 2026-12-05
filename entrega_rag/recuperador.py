@@ -15,6 +15,7 @@ MODEL = "minishlab/potion-multilingual-128M"
 REVISION = "73908c3438cf03b6a01bcb9611d62b23d0726f08"
 
 
+
 @dataclass(frozen=True)
 class Trecho:
     id: str
