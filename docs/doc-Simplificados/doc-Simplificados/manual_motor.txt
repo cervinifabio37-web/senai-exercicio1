@@ -1,0 +1,5 @@
+[MOT-01] O aquecimento acima da faixa habitual do motor deve ser registrado e investigado por equipe autorizada; o documento não estabelece um limite numérico de temperatura para esse motor.
+
+[MOT-02] Oscilações de corrente elétrica podem indicar variação de carga ou outra condição operacional; não permitem, isoladamente, diagnosticar uma falha.
+
+[MOT-03] O histórico de inspeções do motor deve registrar data, equipamento, responsável e observações encontradas.

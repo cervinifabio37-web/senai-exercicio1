@@ -1,0 +1,32 @@
+﻿SITUAÇÃO DE APRENDIZAGEM · RAG SEMÂNTICO
+
+Conteúdo da entrega
+- recuperador.py: consulta livre e avaliação do top 3.
+- dados/: cinco arquivos originais com 18 trechos identificados.
+- referencia.csv: 16 perguntas, categorias, referência e justificativas.
+- resultados/: duas listas completas de candidatos e avaliação por pergunta.
+- Relatorio.pdf: investigação, arquitetura, métricas e análise crítica.
+- PLANO.txt: plano elaborado antes do código e hash da referência.
+- Demonstracao.txt: saída real do terminal e roteiro breve de apresentação.
+
+Reprodução no Windows
+Em um PowerShell aberto nesta pasta, execute os comandos abaixo.
+A versão usada no experimento foi Python 3.14.2.
+
+    python -m venv .venv
+    .\.venv\Scripts\python.exe -m pip install -r requirements.txt
+    .\.venv\Scripts\python.exe -X utf8 recuperador.py --avaliar
+
+O primeiro uso baixa o tokenizer, a configuração e os pesos públicos da
+revisão fixada no código. A instalação e o primeiro download exigem internet.
+As consultas e os textos são processados localmente em CPU. Após o download:
+
+    .\.venv\Scripts\python.exe -X utf8 recuperador.py --offline --avaliar
+    .\.venv\Scripts\python.exe -X utf8 recuperador.py --offline --pergunta "Como agir se dois manuais apresentarem orientações incompatíveis?"
+
+Se a transferência inicial ficar pendente, defina
+$env:HF_HUB_DISABLE_XET = '1' e repita o comando sem --offline.
+A avaliação regrava os CSVs em resultados/. Os CSVs de resultados têm
+separador ponto e vírgula e a referência usa vírgula. Todos são UTF-8 com BOM.
+Os scores dos métodos usam escalas diferentes. O lexical conta termos em
+comum e o semântico calcula cosseno. Use as métricas para comparar rankings.

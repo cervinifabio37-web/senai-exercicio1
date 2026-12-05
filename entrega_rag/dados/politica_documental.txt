@@ -1,0 +1,5 @@
+[MAN-01] Uma resposta técnica deve identificar o documento de origem e o identificador do trecho utilizado.
+
+[MAN-02] Quando os documentos não contêm informação suficiente, a resposta deve declarar a ausência de evidências, sem inventar valores ou procedimentos.
+
+[MAN-03] Em caso de contradição entre documentos, o sistema deve sinalizar a divergência para revisão humana, sem escolher arbitrariamente uma instrução.

@@ -1,0 +1,17 @@
+﻿id,pergunta,categoria,relevantes,justificativa
+Q01,Como impedir que a peça se movimente enquanto o CNC trabalha?,paráfrase,CNC-01,Relaciona fixação e deslocamento da peça.
+Q02,Qual é a temperatura máxima do CNC neste material didático?,valor exato,CNC-03,Informa 65 °C para o CNC fictício.
+Q03,O que conferir no sistema de óleo antes de ligar o centro de usinagem?,sinônimo,CNC-02,Indica conferir nível e funcionamento da lubrificação.
+Q04,O que fazer se a máquina de usinagem tremer fora do normal?,paráfrase,CNC-04,Indica parada segura e avaliação técnica por vibração anormal.
+Q05,Qual é o identificador exato do CNC?,código exato,CNC-05,Identifica o CNC como CNC-LAB-01.
+Q06,Como proceder se a furadeira fizer barulho estranho?,sinônimo,FUR-02,Determina parada segura e comunicação à manutenção por ruído incomum.
+Q07,Como evitar que a broca fique solta na furadeira?,paráfrase,FUR-01,Indica conferir aperto da ferramenta no mandril.
+Q08,Quando é permitido retirar os cavacos da furadeira?,paráfrase,FUR-03,Condiciona a limpeza a equipamento parado e procedimento de segurança.
+Q09,Qual é a temperatura máxima numérica do motor?,sem evidência,,Nenhum limite numérico para o motor. MOT-01 declara essa lacuna.
+Q10,Qual é o torque de aperto do mandril da furadeira?,sem evidência,,"FUR-01 recomenda aperto adequado, sem especificar torque."
+Q11,O que registrar no histórico de inspeções do motor?,explícita,MOT-03,"Enumera data, equipamento, responsável e observações."
+Q12,Como agir se dois manuais apresentarem orientações incompatíveis?,paráfrase,MAN-03,Orienta sinalizar a divergência para revisão humana.
+Q13,Qual é o código exato da furadeira?,código exato,FUR-04,Identifica a furadeira como FUR-LAB-02.
+Q14,O que fazer antes de trabalhar perto de partes móveis?,paráfrase,SEG-01,Indica bloqueio de energia e confirmação de condição segura antes de intervir.
+Q15,Oscilação na corrente prova que o motor está quebrado?,inferência limitada,MOT-02,Explica que a oscilação isolada é insuficiente para diagnosticar falha.
+Q16,Qual é o fabricante do CNC?,sem evidência,,CNC-05 traz o identificador interno. Nenhum trecho informa o fabricante.

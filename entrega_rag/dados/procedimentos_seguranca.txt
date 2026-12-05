@@ -1,0 +1,5 @@
+[SEG-01] Antes de intervir em partes móveis, seguir o procedimento de bloqueio de energia adotado pela organização e confirmar condição segura.
+
+[SEG-02] Ocorrências anormais devem ser registradas e encaminhadas à equipe responsável. O operador não deve improvisar reparos.
+
+[SEG-03] Os documentos deste conjunto são simulações educacionais e não substituem manuais de fabricantes, normas aplicáveis ou procedimentos reais de segurança.

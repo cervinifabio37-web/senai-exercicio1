@@ -1,0 +1,7 @@
+[FUR-01] Antes de utilizar a furadeira de bancada, verificar a fixação da peça e o aperto adequado da ferramenta no mandril.
+
+[FUR-02] A presença de ruído incomum durante a perfuração exige parada segura e comunicação à manutenção para avaliação.
+
+[FUR-03] A limpeza de cavacos deve ocorrer com o equipamento parado e conforme o procedimento de segurança da organização.
+
+[FUR-04] O código de identificação da furadeira neste conjunto documental é FUR-LAB-02.

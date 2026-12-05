@@ -1,0 +1,9 @@
+[CNC-01] Antes de iniciar a operação do centro de usinagem, o operador deve conferir a fixação da peça no dispositivo de sujeição. Uma peça mal fixada pode se deslocar durante a usinagem.
+
+[CNC-02] A inspeção de rotina inclui observar o nível do lubrificante e o funcionamento do sistema de lubrificação antes da partida.
+
+[CNC-03] Para fins exclusivamente didáticos, a temperatura máxima de operação indicada neste manual fictício é 65 °C.
+
+[CNC-04] Se houver vibração anormal, interromper a operação de forma segura e solicitar avaliação técnica. Não presumir a causa apenas pela vibração.
+
+[CNC-05] O identificador do equipamento de usinagem neste conjunto documental é CNC-LAB-01.

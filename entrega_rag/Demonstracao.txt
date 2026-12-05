@@ -1,0 +1,51 @@
+Demonstração em terminal — cerca de 1 minuto
+
+1. Execute a avaliação e compare as três métricas das 13 perguntas com evidência.
+2. Consulte Q12 e mostre que MAN-03 aparece em primeiro no semântico, com fonte e texto.
+3. Consulte Q09 e leia MOT-01. O limite do motor está ausente; 65 °C pertence ao CNC fictício.
+
+Saída de uma execução real com o modelo em cache
+
+> python -X utf8 recuperador.py --offline --avaliar
+lexical (13 perguntas com evidência) | Recall@3 69.23% | Precisão@3 23.08% | Top 1 53.85%
+semantico (13 perguntas com evidência) | Recall@3 92.31% | Precisão@3 30.77% | Top 1 69.23%
+
+> python -X utf8 recuperador.py --offline --pergunta "Como agir se dois manuais apresentarem orientações incompatíveis?"
+
+LEXICAL
+1. [CNC-01] manual_cnc.txt (1.0000)
+   Antes de iniciar a operação do centro de usinagem, o operador deve conferir a fixação da peça no dispositivo de sujeição. Uma peça mal fixada pode se deslocar durante a usinagem.
+2. [CNC-04] manual_cnc.txt (1.0000)
+   Se houver vibração anormal, interromper a operação de forma segura e solicitar avaliação técnica. Não presumir a causa apenas pela vibração.
+3. [SEG-03] procedimentos_seguranca.txt (1.0000)
+   Os documentos deste conjunto são simulações educacionais e não substituem manuais de fabricantes, normas aplicáveis ou procedimentos reais de segurança.
+
+SEMANTICO
+1. [MAN-03] politica_documental.txt (0.3895)
+   Em caso de contradição entre documentos, o sistema deve sinalizar a divergência para revisão humana, sem escolher arbitrariamente uma instrução.
+2. [SEG-01] procedimentos_seguranca.txt (0.3677)
+   Antes de intervir em partes móveis, seguir o procedimento de bloqueio de energia adotado pela organização e confirmar condição segura.
+3. [SEG-03] procedimentos_seguranca.txt (0.3636)
+   Os documentos deste conjunto são simulações educacionais e não substituem manuais de fabricantes, normas aplicáveis ou procedimentos reais de segurança.
+
+Resultados são candidatos de um acervo fictício. A suficiência da evidência requer revisão.
+
+> python -X utf8 recuperador.py --offline --pergunta "Qual é a temperatura máxima numérica do motor?"
+
+LEXICAL
+1. [CNC-03] manual_cnc.txt (4.0000)
+   Para fins exclusivamente didáticos, a temperatura máxima de operação indicada neste manual fictício é 65 °C.
+2. [MOT-01] manual_motor.txt (3.0000)
+   O aquecimento acima da faixa habitual do motor deve ser registrado e investigado por equipe autorizada; o documento não estabelece um limite numérico de temperatura para esse motor.
+3. [CNC-01] manual_cnc.txt (2.0000)
+   Antes de iniciar a operação do centro de usinagem, o operador deve conferir a fixação da peça no dispositivo de sujeição. Uma peça mal fixada pode se deslocar durante a usinagem.
+
+SEMANTICO
+1. [MOT-01] manual_motor.txt (0.6071)
+   O aquecimento acima da faixa habitual do motor deve ser registrado e investigado por equipe autorizada; o documento não estabelece um limite numérico de temperatura para esse motor.
+2. [CNC-03] manual_cnc.txt (0.4858)
+   Para fins exclusivamente didáticos, a temperatura máxima de operação indicada neste manual fictício é 65 °C.
+3. [CNC-04] manual_cnc.txt (0.2562)
+   Se houver vibração anormal, interromper a operação de forma segura e solicitar avaliação técnica. Não presumir a causa apenas pela vibração.
+
+Resultados são candidatos de um acervo fictício. A suficiência da evidência requer revisão.

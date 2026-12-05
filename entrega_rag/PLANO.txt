@@ -1,0 +1,12 @@
+1. Investigar divergências de vocabulário em consultas industriais.
+2. Medir a recuperação de evidências no top 3.
+3. Usar as 16 perguntas do PDF e os 18 trechos TXT.
+4. Preservar IDs e nomes de arquivo como metadados.
+5. Fixar referência, justificativas e k antes da execução.
+6. Arquitetura: TXT → trechos → ranking lexical e Model2Vec por cosseno → CSV → avaliador → relatório. Consulta livre por terminal com ID, fonte, score e texto.
+7. Implementar ingestão, rankings e avaliação incrementalmente.
+8. Executar ambos, validar CSVs e registrar demonstração.
+9. Analisar paráfrases, códigos, falsos positivos e ausência de evidência.
+10. Documentar reprodução, decisões e limites.
+Adaptação inicial: implementar ranking lexical por termos distintos em comum e avaliador de interseção, pois os executáveis não estavam nos materiais.
+Referência fixada antes de executar: SHA-256 358ec6aa58babc8422fe6e71b885453c4c2b98241c2c2c1f454a82bd15efdbd8
